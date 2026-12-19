@@ -20,6 +20,6 @@ Python · Flask · FastAPI · React · MySQL · SQLite · ONNX Runtime · Groq /
 
 ### Reach me
 
-[LinkedIn](www.linkedin.com/in/ved-patel-474a0031b
+### Reach me
 
-) · [Email](mailto:ved46421@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ved-patel-474a0031b) · [Email](mailto:ved46421@gmail.com)

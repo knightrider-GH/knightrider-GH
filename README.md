@@ -1,25 +1,20 @@
-## Hi, I'm Ved
+## Hi, I'm Ved Patel
 
-I'm an IT student in Mumbai (graduating 2028). I mostly build Python backends, and lately I've been making small tools that other developers can actually use.
+I'm a third-year IT student in Mumbai, graduating in 2028. I build Python backends and tools that help developers spot bugs.
 
-Right now I'm working on **[unbroken](https://github.com/knightrider-GH/unbroken)** and looking for open-source projects to contribute to.
+### What I'm working on
 
-### What I've built
+[**unbroken**](https://github.com/knightrider-GH/unbroken) records requests to a Python web app and replays them after a code change. If an endpoint still returns `200 OK` but stops writing to the database, I want to know about it.
 
-**[unbroken](https://github.com/knightrider-GH/unbroken)**: records how your Python web API behaves and shows exactly what changed after a code edit, including edits made by AI coding agents. Published on PyPI (`pip install unbroken`), tested on Windows, macOS and Linux.
+[Try the examples](https://github.com/knightrider-GH/unbroken/tree/main/examples) · [Read the end-to-end tests](https://github.com/knightrider-GH/unbroken/blob/main/tests/test_end_to_end.py) · [See CI runs](https://github.com/knightrider-GH/unbroken/actions/workflows/ci.yml)
 
-**[StockIntel Terminal](https://github.com/knightrider-GH/stockintel-terminal)**: scrapes NSE corporate filings, summarizes them with LLaMA 3, and sends Telegram and email alerts. Flask, React, MySQL.
+### Open source
 
-**[Foodify](https://github.com/knightrider-GH/foodify-smart-grocery-analyzer)**: scan a grocery bill and get a health score for every item, healthier swaps and an AI nutrition coach. Google Cloud Vision OCR, LLaMA 3.3, Flask, React.
+I built [Double-Tap Caps Lock](https://github.com/knightrider-GH/double-tap-caps-lock) for Windows to prevent accidental key presses from toggling Caps Lock. Windhawk [merged the first version](https://github.com/ramensoftware/windhawk-mods/pull/8970). A user then reported that the Windows setting to turn off Caps Lock with Shift could leave it stuck on. Here's the [bug report](https://github.com/knightrider-GH/double-tap-caps-lock/issues/1) and my [follow-up patch with test results](https://github.com/ramensoftware/windhawk-mods/pull/9141).
 
-**[NeuroLens AI](https://github.com/knightrider-GH/neurolens-ai)**: object detection, OCR, image enhancement and spoken scene descriptions running fully on-device with ONNX Runtime. FastAPI.
+### Other projects
 
-### Tools I use
+- [**StockIntel Terminal**](https://github.com/knightrider-GH/stockintel-terminal) tracks NSE filings and sends watchlist alerts. Built with Flask, MySQL and React.
+- [**PromptGuard**](https://github.com/knightrider-GH/Promptguard) checks text locally for sensitive information before it's sent to an AI chat. Built with TypeScript.
 
-Python · Flask · FastAPI · React · MySQL · SQLite · ONNX Runtime · Groq / LLaMA · Git · GitHub Actions
-
-### Reach me
-
-### Reach me
-
-[LinkedIn](https://www.linkedin.com/in/ved-patel-474a0031b) · [Email](mailto:ved46421@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ved-patel-474a0031b)

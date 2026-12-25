@@ -1,20 +1,17 @@
 ## Hi, I'm Ved Patel
 
-I'm a third-year IT student in Mumbai, graduating in 2028. I build Python backends and tools that help developers spot bugs.
+I'm a third-year Information Technology student in Mumbai, graduating in 2028. I like figuring out why software behaves differently from what someone expected, especially when I can reproduce the problem in a few lines of code.
 
-### What I'm working on
+I write mostly Python and use SQL for the data behind my apps. I also work with React when I need a web interface.
 
-[**unbroken**](https://github.com/knightrider-GH/unbroken) records requests to a Python web app and replays them after a code change. If an endpoint still returns `200 OK` but stops writing to the database, I want to know about it.
+### What I'm learning
 
-[Try the examples](https://github.com/knightrider-GH/unbroken/tree/main/examples) · [Read the end-to-end tests](https://github.com/knightrider-GH/unbroken/blob/main/tests/test_end_to_end.py) · [See CI runs](https://github.com/knightrider-GH/unbroken/actions/workflows/ci.yml)
+- How to trace a request from an API endpoint to the database and test what actually changed.
+- How to read an unfamiliar codebase, make a small fix and work through feedback from maintainers.
+- How to choose the right data structure for a problem. I practise in Python.
 
 ### Open source
 
-I built [Double-Tap Caps Lock](https://github.com/knightrider-GH/double-tap-caps-lock) for Windows to prevent accidental key presses from toggling Caps Lock. After Windhawk [merged v1.0.0](https://github.com/ramensoftware/windhawk-mods/pull/8970), a user [reported that Caps Lock could get stuck on](https://github.com/knightrider-GH/double-tap-caps-lock/issues/1) when Windows was set to turn it off with Shift. I reproduced the bug with both Shift keys and tested the fix on Windows. Windhawk [merged the fix in v1.1.0](https://github.com/ramensoftware/windhawk-mods/pull/9141).
+Windhawk merged [my first contribution](https://github.com/ramensoftware/windhawk-mods/pull/8970) and [my fix for a Shift key bug](https://github.com/ramensoftware/windhawk-mods/pull/9141) that a user reported.
 
-### Other projects
-
-- [**StockIntel Terminal**](https://github.com/knightrider-GH/stockintel-terminal) tracks NSE filings and sends watchlist alerts. Built with Flask, MySQL and React.
-- [**PromptGuard**](https://github.com/knightrider-GH/Promptguard) checks text locally for sensitive information before it's sent to an AI chat. Built with TypeScript.
-
-[LinkedIn](https://www.linkedin.com/in/ved-patel-474a0031b)
+[LinkedIn](https://www.linkedin.com/in/ved-patel-474a0031b) · [Writing on Medium](https://medium.com/@ved.patel24)

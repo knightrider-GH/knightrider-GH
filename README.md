@@ -10,7 +10,7 @@ I'm a third-year IT student in Mumbai, graduating in 2028. I build Python backen
 
 ### Open source
 
-I built [Double-Tap Caps Lock](https://github.com/knightrider-GH/double-tap-caps-lock) for Windows to prevent accidental key presses from toggling Caps Lock. Windhawk [merged the first version](https://github.com/ramensoftware/windhawk-mods/pull/8970). A user then reported that the Windows setting to turn off Caps Lock with Shift could leave it stuck on. Here's the [bug report](https://github.com/knightrider-GH/double-tap-caps-lock/issues/1) and my [follow-up patch with test results](https://github.com/ramensoftware/windhawk-mods/pull/9141).
+I built [Double-Tap Caps Lock](https://github.com/knightrider-GH/double-tap-caps-lock) for Windows to prevent accidental key presses from toggling Caps Lock. After Windhawk [merged v1.0.0](https://github.com/ramensoftware/windhawk-mods/pull/8970), a user [reported that Caps Lock could get stuck on](https://github.com/knightrider-GH/double-tap-caps-lock/issues/1) when Windows was set to turn it off with Shift. I reproduced the bug with both Shift keys and tested the fix on Windows. Windhawk [merged the fix in v1.1.0](https://github.com/ramensoftware/windhawk-mods/pull/9141).
 
 ### Other projects
 
